@@ -1,0 +1,31 @@
+# Maven
+target/
+*.log
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+credentials.json
+*.key
+*.p12
+
+# Docker
+*.env
+docker-compose.override.yml
+
+# Misc
+.env
+node_modules/
+.vscode/
+
+# Java properties
+*.properties
+application-local.yml

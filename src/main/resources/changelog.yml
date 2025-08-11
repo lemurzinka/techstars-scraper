@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 20250810-unique-job-url
+      author: you
+      changes:
+        - createIndex:
+            indexName: ux_jobs_job_page_url
+            tableName: jobs
+            unique: true
+            columns:
+              - column:
+                  name: job_page_url
